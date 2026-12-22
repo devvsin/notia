@@ -28,7 +28,7 @@ I wanted the speed of Google Keep with the depth of Notion, on a phone. So far y
 You need Node.js, a [Supabase](https://supabase.com) project, and Expo Go on your phone.
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/devvsin/notia
 cd notia
 npm install
 ```
